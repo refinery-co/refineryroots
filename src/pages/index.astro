@@ -1,0 +1,188 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Refinery Roots" description="Growing done properly — aroids, greenhouse, hydroponics, raised beds. Protocols sourced, cited, refined.">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">Rodeo, California · Est. 1896</span>
+      <h1>Roots from<br/><em>harder ground.</em></h1>
+      <p class="subhead">
+        Rodeo grew up in the shadow of California's first oil refinery. So did this.
+        What started as anthuriums in a grow tent became a systematic obsession with
+        what plants actually need — not collector instinct, not garden-center guesswork.
+        Protocols. Sourced. Cited. Refined.
+      </p>
+      <div class="hero-actions">
+        <a href="/protocols" class="btn-primary">Start with protocols</a>
+        <a href="/about" class="btn-ghost">The origin →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- START HERE -->
+  <section class="start-here">
+    <div class="container">
+      <h2>Start here.</h2>
+      <div class="card-grid">
+        <a href="/protocols/foliar" class="card">
+          <span class="card-icon">🌿</span>
+          <h3>Foliar protocols</h3>
+          <p>4-spray rotation: Nutrient, Azamax, Spinosad, Copper. Mix orders, scaling, compatibility rules.</p>
+          <span class="card-link">Read protocol →</span>
+        </a>
+        <a href="/protocols/ipm" class="card">
+          <span class="card-icon">🛡</span>
+          <h3>IPM</h3>
+          <p>Quarantine protocol, SNS-209 preventative drench, Safari 20SG systemic escalation.</p>
+          <span class="card-link">Read protocol →</span>
+        </a>
+        <a href="/protocols/nutrients" class="card">
+          <span class="card-icon">💧</span>
+          <h3>Nutrients</h3>
+          <p>MSU 4-week rotation: 13-3-15 base → 19-4-23 push → Recharge. Biological supplement rules.</p>
+          <span class="card-link">Read protocol →</span>
+        </a>
+        <a href="/protocols/acclimation" class="card">
+          <span class="card-icon">🌱</span>
+          <h3>Acclimation</h3>
+          <p>New arrival protocol — 14 days, no fertilizer, root inoculation, pest closeout.</p>
+          <span class="card-link">Read protocol →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROACH -->
+  <section class="approach">
+    <div class="container">
+      <div class="approach-inner">
+        <div class="approach-text">
+          <span class="tag">Approach</span>
+          <h2>Optimize for not losing a plant before optimizing for maximum growth.</h2>
+          <p>
+            Sources conflict. Labels are sometimes wrong. When that happens, the more conservative,
+            plant-physiology-grounded position holds until evidence says otherwise.
+          </p>
+          <p>
+            A dead collector specimen is a permanent loss. An extra week of acclimation costs nothing.
+          </p>
+          <p>
+            Every claim here traces back to a source — a label, a study, a collector with
+            documented results. If something in here is wrong, it gets corrected and the reason
+            is documented.
+          </p>
+          <a href="/about" class="btn-ghost" style="margin-top:1rem;display:inline-block;">Read the full approach →</a>
+        </div>
+        <div class="approach-stat">
+          <div class="stat">
+            <span class="stat-num">5</span>
+            <span class="stat-label">Core protocols</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">1896</span>
+            <span class="stat-label">The ground this came from</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">0</span>
+            <span class="stat-label">Uncited claims</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AROIDS -->
+  <section class="aroids">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="tag">Collection</span>
+          <h2>Aroid field notes</h2>
+          <p>Anthurium and aroid collector guide — clone systems, breeder lineage, California shipping, care science. Not a price list. A knowledge base.</p>
+        </div>
+        <a href="/aroids" class="btn-ghost">Browse collection →</a>
+      </div>
+      <div class="aroid-list">
+        <a href="/aroids/monstera" class="aroid-item">
+          <span class="aroid-name">Monstera</span>
+          <span class="aroid-desc">Albo, Thai Constellation, White Tiger — clone verification, price ranges, care.</span>
+          <span class="aroid-arrow">→</span>
+        </a>
+        <a href="/aroids" class="aroid-item aroid-more">
+          <span class="aroid-name">More in the guide</span>
+          <span class="aroid-desc">Anthuriums, Philodendrons, and the full collection.</span>
+          <span class="aroid-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIELD NOTES -->
+  <section class="field-notes">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="tag">Field Notes</span>
+          <h2>From the repo</h2>
+          <p>Everything here is versioned on GitHub. Find an error, a better source, or a protocol gap — open an issue or PR.</p>
+        </div>
+        <a href="https://github.com/refinery-co/roots" target="_blank" rel="noopener" class="btn-ghost">↗ View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+</Base>
+
+<style>
+.hero { padding: 8rem 0 6rem; border-bottom: 1px solid var(--border); }
+.eyebrow { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--sage); margin-bottom: 2rem; }
+.hero h1 { font-size: clamp(3rem, 7vw, 5.5rem); letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 2rem; max-width: 14ch; }
+.hero h1 em { font-style: italic; color: var(--sage-light); }
+.hero .subhead { font-size: 1.1rem; line-height: 1.75; max-width: 56ch; color: var(--cream-dim); margin-bottom: 2.5rem; }
+.hero-actions { display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; }
+.btn-primary { display: inline-block; background: var(--sage); color: var(--charcoal); font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; padding: 0.75rem 1.5rem; border-radius: 2px; }
+.btn-primary:hover { background: var(--sage-light); color: var(--charcoal); }
+.btn-ghost { display: inline-block; color: var(--cream-dim); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; padding: 0.75rem 0; border-bottom: 1px solid var(--border); }
+.btn-ghost:hover { color: var(--cream); border-color: var(--cream-dim); }
+
+.start-here { padding: 6rem 0; border-bottom: 1px solid var(--border); }
+.start-here h2 { margin-bottom: 2.5rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+.card { background: var(--charcoal-mid); padding: 2rem; display: flex; flex-direction: column; gap: 0.5rem; transition: background 0.15s; }
+.card:hover { background: var(--charcoal-light); }
+.card-icon { font-size: 1.5rem; margin-bottom: 0.5rem; }
+.card h3 { font-size: 1rem; color: var(--cream); margin: 0; }
+.card p { font-size: 0.875rem; line-height: 1.6; margin: 0; flex: 1; }
+.card-link { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--sage); margin-top: 0.5rem; }
+
+.approach { padding: 6rem 0; border-bottom: 1px solid var(--border); }
+.approach-inner { display: grid; grid-template-columns: 1fr 240px; gap: 6rem; align-items: start; }
+.approach-text .tag { margin-bottom: 1.5rem; display: inline-block; }
+.approach-stat { display: flex; flex-direction: column; gap: 2.5rem; padding-top: 0.5rem; }
+.stat-num { display: block; font-family: var(--font-serif); font-size: 3rem; color: var(--sage-light); line-height: 1; }
+.stat-label { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--cream-dim); margin-top: 0.4rem; }
+
+.aroids { padding: 6rem 0; border-bottom: 1px solid var(--border); }
+.section-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 2rem; margin-bottom: 2.5rem; flex-wrap: wrap; }
+.section-head .tag { margin-bottom: 0.75rem; display: block; }
+.section-head p { margin-bottom: 0; }
+.aroid-list { display: flex; flex-direction: column; }
+.aroid-item { display: grid; grid-template-columns: 160px 1fr 24px; align-items: center; gap: 2rem; padding: 1.25rem 0; border-top: 1px solid var(--border); }
+.aroid-item:last-child { border-bottom: 1px solid var(--border); }
+.aroid-name { font-family: var(--font-serif); font-size: 1.1rem; color: var(--cream); font-style: italic; }
+.aroid-desc { font-size: 0.875rem; color: var(--cream-dim); }
+.aroid-arrow { color: var(--sage); font-size: 1.1rem; justify-self: end; }
+.aroid-more .aroid-name { font-style: normal; color: var(--cream-dim); font-size: 0.95rem; }
+
+.field-notes { padding: 6rem 0; }
+
+@media (max-width: 700px) {
+  .hero { padding: 5rem 0 4rem; }
+  .approach-inner { grid-template-columns: 1fr; gap: 3rem; }
+  .approach-stat { flex-direction: row; flex-wrap: wrap; gap: 2rem; }
+  .aroid-item { grid-template-columns: 1fr 24px; }
+  .aroid-desc { display: none; }
+}
+</style>

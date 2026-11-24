@@ -1,0 +1,117 @@
+---
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { title = 'Refinery Roots', description = 'Growing done properly — aroids, greenhouse, hydroponics, raised beds. Built from botany research and what actually works at the plant level.' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content={description} />
+  <title>{title === 'Refinery Roots' ? title : `${title} · Refinery Roots`}</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a href="/" class="wordmark">Refinery Roots</a>
+        <ul>
+          <li><a href="/protocols">Protocols</a></li>
+          <li><a href="/aroids">Aroids</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="https://github.com/refinery-co/roots" target="_blank" rel="noopener" class="gh-link">↗ GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <slot />
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Refinery Roots · Rodeo, California · <a href="https://instagram.com/refineryroots" target="_blank" rel="noopener">@refineryroots</a></p>
+    </div>
+  </footer>
+</body>
+</html>
+
+<style is:global>
+  @import '../styles/global.css';
+
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 1.25rem 0;
+    position: sticky;
+    top: 0;
+    background: var(--charcoal);
+    z-index: 100;
+  }
+
+  header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+
+  .wordmark {
+    font-family: var(--font-serif);
+    font-size: 1.1rem;
+    color: var(--cream);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+
+  .wordmark:hover { color: var(--cream); }
+
+  header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    padding: 0;
+    margin: 0;
+    align-items: center;
+  }
+
+  header nav li { margin: 0; }
+
+  header nav a {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--cream-dim);
+  }
+
+  header nav a:hover { color: var(--cream); }
+
+  .gh-link { color: var(--sage) !important; }
+
+  main { min-height: calc(100vh - 140px); }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem 0;
+    margin-top: 6rem;
+  }
+
+  footer p {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--cream-dim);
+    max-width: none;
+    margin: 0;
+  }
+
+  @media (max-width: 600px) {
+    header nav ul { gap: 1rem; }
+    .gh-link { display: none; }
+  }
+</style>

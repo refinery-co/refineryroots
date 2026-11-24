@@ -1,0 +1,112 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="About" description="Refinery Roots — from Rodeo, California. The origin story.">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Rodeo, California · 94572</span>
+      <h1>About Refinery Roots</h1>
+    </div>
+  </section>
+
+  <section class="about-body">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-main">
+          <p class="lede">
+            Rodeo, California sits in the shadow of one of the country's largest oil refineries.
+            Growing up there meant waking up to the smell of sulfur, running evacuation drills at school,
+            watching the buffer zone between the plant and the neighborhood shrink and grow with the decades.
+            That refinery is now a renewable energy facility. The buffer zone is still there.
+          </p>
+
+          <p>
+            Coming back to Rodeo means coming back to that history. What I found on the other side of it
+            was gardening — tending anthuriums in a tent, learning soil biology, figuring out why a plant
+            was struggling and what it actually needed. And separately, wine. Cocktails. The craft of making
+            something from raw ingredients with enough patience and enough attention to get it right.
+          </p>
+
+          <p>
+            The name came naturally. A refinery takes something raw and processes it into something usable.
+            That's what this is — raw material from every direction (textbooks, collector community knowledge,
+            YouTube deep-dives, product labels, plant biology research) refined into protocols you can actually
+            follow. Refinery Roots.
+          </p>
+
+          <p>
+            Both are about the same thing: paying attention, tracing things back to their source, and doing
+            the work properly instead of guessing.
+          </p>
+
+          <hr />
+
+          <h2>What this is</h2>
+          <p>
+            A living knowledge base for growers who want to understand why, not just what.
+          </p>
+          <p>
+            Every protocol here traces back to a source — a label, a study, a collector with documented results.
+            When sources conflict, the more conservative, plant-physiology-grounded position wins until evidence
+            says otherwise. When something in here is wrong, it gets corrected and the reason is documented.
+          </p>
+
+          <blockquote>
+            Optimize for not losing a plant before optimizing for maximum growth. A dead collector specimen
+            is a permanent loss. An extra week of acclimation costs nothing.
+          </blockquote>
+
+          <hr />
+
+          <h2>Who this is for</h2>
+          <ul>
+            <li><strong>The casual reader:</strong> browse the protocols, follow the reference cards, share what's useful.</li>
+            <li><strong>The grower running this system:</strong> download the repo, fork it, adapt it to your conditions and your collection. The protocols are starting points. Your environment and your plants will tell you where to adjust.</li>
+            <li><strong>The researcher:</strong> every claim has a source. If you have better data, open a PR.</li>
+          </ul>
+        </div>
+
+        <aside class="about-aside">
+          <div class="aside-block">
+            <span class="aside-label">Location</span>
+            <span class="aside-val">Rodeo, California</span>
+          </div>
+          <div class="aside-block">
+            <span class="aside-label">Refinery est.</span>
+            <span class="aside-val">1896</span>
+          </div>
+          <div class="aside-block">
+            <span class="aside-label">Instagram</span>
+            <a href="https://instagram.com/refineryroots" target="_blank" rel="noopener" class="aside-val aside-link">@refineryroots</a>
+          </div>
+          <div class="aside-block">
+            <span class="aside-label">Source</span>
+            <a href="https://github.com/refinery-co/roots" target="_blank" rel="noopener" class="aside-val aside-link">↗ github.com/refinery-co/roots</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+.page-hero { padding: 6rem 0 4rem; border-bottom: 1px solid var(--border); }
+.eyebrow { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--sage); margin-bottom: 1.5rem; }
+
+.about-body { padding: 5rem 0 8rem; }
+.about-grid { display: grid; grid-template-columns: 1fr 220px; gap: 6rem; align-items: start; }
+
+.lede { font-size: 1.15rem; color: var(--cream); line-height: 1.8; margin-bottom: 1.5rem; max-width: none; }
+
+.about-aside { position: sticky; top: 6rem; display: flex; flex-direction: column; gap: 2rem; }
+.aside-block { display: flex; flex-direction: column; gap: 0.3rem; }
+.aside-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--sage); }
+.aside-val { font-size: 0.95rem; color: var(--cream); }
+.aside-link { color: var(--sage-light); }
+.aside-link:hover { color: var(--cream); }
+
+@media (max-width: 700px) {
+  .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .about-aside { position: static; flex-direction: row; flex-wrap: wrap; gap: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+}
+</style>

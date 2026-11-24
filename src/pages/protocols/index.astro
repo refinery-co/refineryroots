@@ -1,0 +1,108 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="Protocols" description="Core growing protocols — foliar sprays, nutrients, IPM, biologicals, acclimation. Sourced, cited, refined.">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Knowledge base</span>
+      <h1>Protocols</h1>
+      <p>Fundamental protocols that apply across every growing context. Each traces back to a source. When sources conflict, the more conservative, plant-physiology-grounded position holds.</p>
+    </div>
+  </section>
+
+  <section class="protocol-list">
+    <div class="container">
+      <a href="/protocols/foliar" class="protocol-item">
+        <div class="protocol-meta">
+          <span class="protocol-num">01</span>
+          <span class="tag">Spray</span>
+        </div>
+        <div class="protocol-body">
+          <h2>Foliar protocols</h2>
+          <p>4-spray rotation: Nutrient (N), Azamax (A), Spinosad (B), Copper (C). Mix orders, scaling columns for 1gal/32oz/16oz, compatibility rules, batch size notes.</p>
+        </div>
+        <span class="protocol-arrow">→</span>
+      </a>
+
+      <a href="/protocols/nutrients" class="protocol-item">
+        <div class="protocol-meta">
+          <span class="protocol-num">02</span>
+          <span class="tag">Feed</span>
+        </div>
+        <div class="protocol-body">
+          <h2>Nutrients</h2>
+          <p>MSU 4-week rotation: 13-3-15 base → 19-4-23 push → Recharge. Biological supplement rules. When and why to push vs hold.</p>
+        </div>
+        <span class="protocol-arrow">→</span>
+      </a>
+
+      <a href="/protocols/ipm" class="protocol-item">
+        <div class="protocol-meta">
+          <span class="protocol-num">03</span>
+          <span class="tag">Pest</span>
+        </div>
+        <div class="protocol-body">
+          <h2>IPM</h2>
+          <p>Quarantine protocol, SNS-209 preventative drench, Safari 20SG systemic escalation. The ladder from preventative to aggressive intervention.</p>
+        </div>
+        <span class="protocol-arrow">→</span>
+      </a>
+
+      <a href="/protocols/biologicals" class="protocol-item">
+        <div class="protocol-meta">
+          <span class="protocol-num">04</span>
+          <span class="tag">Biology</span>
+        </div>
+        <div class="protocol-body">
+          <h2>Biologicals</h2>
+          <p>Hydroguard, FGX, Orca — why fresh only, what can live in a reservoir, what can't. Compatibility rules. Timing in relation to other inputs.</p>
+        </div>
+        <span class="protocol-arrow">→</span>
+      </a>
+
+      <a href="/protocols/acclimation" class="protocol-item">
+        <div class="protocol-meta">
+          <span class="protocol-num">05</span>
+          <span class="tag">Arrival</span>
+        </div>
+        <div class="protocol-body">
+          <h2>Acclimation</h2>
+          <p>New arrival protocol — 14 days, no fertilizer, root inoculation, pest closeout. Optimize for not losing a plant before optimizing for growth.</p>
+        </div>
+        <span class="protocol-arrow">→</span>
+      </a>
+    </div>
+  </section>
+</Base>
+
+<style>
+.page-hero { padding: 6rem 0 4rem; border-bottom: 1px solid var(--border); }
+.eyebrow { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--sage); margin-bottom: 1.5rem; }
+.page-hero h1 { margin-bottom: 1.5rem; }
+.page-hero p { font-size: 1.05rem; max-width: 60ch; }
+
+.protocol-list { padding: 4rem 0 8rem; }
+.protocol-item {
+  display: grid;
+  grid-template-columns: 120px 1fr 32px;
+  gap: 3rem;
+  align-items: start;
+  padding: 2.5rem 0;
+  border-top: 1px solid var(--border);
+  transition: background 0.15s;
+}
+.protocol-item:last-child { border-bottom: 1px solid var(--border); }
+.protocol-item:hover .protocol-arrow { color: var(--cream); }
+
+.protocol-meta { display: flex; flex-direction: column; gap: 0.75rem; padding-top: 0.4rem; }
+.protocol-num { font-family: var(--font-serif); font-size: 1.5rem; color: var(--charcoal-light); }
+.protocol-body h2 { font-size: 1.3rem; margin-bottom: 0.75rem; }
+.protocol-body p { font-size: 0.9rem; margin: 0; }
+.protocol-arrow { color: var(--sage); font-size: 1.3rem; padding-top: 0.5rem; }
+
+@media (max-width: 600px) {
+  .protocol-item { grid-template-columns: 1fr 24px; }
+  .protocol-meta { flex-direction: row; align-items: center; grid-column: 1; }
+  .protocol-num { font-size: 1rem; }
+}
+</style>
