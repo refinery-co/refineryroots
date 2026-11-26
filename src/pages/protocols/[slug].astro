@@ -1,0 +1,68 @@
+---
+import Base from '../../layouts/Base.astro';
+
+export async function getStaticPaths() {
+  const files = import.meta.glob('../../fundamentals/**/*.md', { eager: true });
+  return Object.entries(files).map(([path, mod]: [string, any]) => {
+    // path like ../../../fundamentals/foliar/foliar-n-nutrients.md
+    const parts = path.split('/');
+    const filename = parts[parts.length - 1].replace('.md', '');
+    const section = parts[parts.length - 2];
+    return {
+      params: { slug: filename },
+      props: { mod, section, path },
+    };
+  });
+}
+
+const { mod, section, path } = Astro.props;
+const { Content } = mod;
+
+// Extract title from first h1 in content (since no frontmatter)
+const rawContent = mod.rawContent?.() ?? '';
+const titleMatch = rawContent.match(/^#\s+(.+)$/m);
+const title = titleMatch ? titleMatch[1] : mod.file?.split('/').pop()?.replace('.md', '') ?? 'Protocol';
+---
+
+<Base title={title}>
+  <section class="page-hero">
+    <div class="container">
+      <a href="/protocols" class="back">← Protocols</a>
+      <span class="eyebrow">{section}</span>
+      <h1>{title}</h1>
+    </div>
+  </section>
+  <section class="content-body">
+    <div class="container">
+      <div class="prose">
+        <Content />
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+.page-hero { padding: 5rem 0 3rem; border-bottom: 1px solid var(--border); }
+.back { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--sage); display: block; margin-bottom: 1.5rem; }
+.back:hover { color: var(--cream); }
+.eyebrow { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--cream-dim); margin-bottom: 1rem; }
+.page-hero h1 { font-size: clamp(1.6rem, 4vw, 2.5rem); }
+
+.content-body { padding: 4rem 0 8rem; }
+
+.prose { max-width: 72ch; }
+.prose :global(h1) { display: none; } /* title already in hero */
+.prose :global(h2) { font-size: 1.3rem; margin: 2.5rem 0 1rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+.prose :global(h2:first-of-type) { border-top: none; padding-top: 0; margin-top: 0; }
+.prose :global(h3) { font-size: 1rem; margin: 1.5rem 0 0.5rem; }
+.prose :global(p) { font-size: 0.95rem; }
+.prose :global(strong) { color: var(--cream); }
+.prose :global(code) { font-size: 0.82rem; }
+.prose :global(hr) { margin: 2rem 0; }
+.prose :global(ul), .prose :global(ol) { font-size: 0.95rem; }
+.prose :global(blockquote) { font-size: 0.95rem; }
+
+/* Tables get special treatment for protocol data */
+.prose :global(table) { font-size: 0.85rem; }
+.prose :global(td:first-child) { color: var(--cream); font-weight: 500; }
+</style>

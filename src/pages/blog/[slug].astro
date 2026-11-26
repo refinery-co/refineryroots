@@ -1,0 +1,83 @@
+---
+export async function getStaticPaths() {
+  const posts = import.meta.glob('../../blog/**/*.md');
+  return await Promise.all(
+    Object.entries(posts).map(async ([path, load]) => {
+      const mod = await load();
+      const slug = path.split('/').pop().replace('.md', '');
+      return { params: { slug }, props: { ...mod.frontmatter, Content: mod.Content } };
+    })
+  );
+}
+
+import Base from '../../layouts/Base.astro';
+const { title, date, description, tags, Content } = Astro.props;
+const dateStr = date ? new Date(date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }) : '';
+---
+<Base title={`${title} — Refinery Roots`}>
+  <div class="post-wrap">
+    <a class="back" href="/blog">← Field Notes</a>
+
+    <header class="post-header">
+      <div class="post-meta">
+        {dateStr && <span class="post-date">{dateStr}</span>}
+        {tags && tags.map(t => <span class="post-tag">{t}</span>)}
+      </div>
+      <h1>{title}</h1>
+      {description && <p class="lead">{description}</p>}
+    </header>
+
+    <article class="post-body">
+      <Content />
+    </article>
+  </div>
+</Base>
+
+<style>
+  .post-wrap { max-width: 720px; padding: 48px 0 96px; }
+  .back {
+    display: inline-block;
+    font-family: 'Arial', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #7a9e7e;
+    text-decoration: none;
+    margin-bottom: 40px;
+  }
+  .back:hover { color: #f0ead8; }
+  .post-header { margin-bottom: 48px; border-bottom: 1px solid #2a2a28; padding-bottom: 32px; }
+  .post-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .post-date {
+    font-family: 'Arial', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #666;
+  }
+  .post-tag {
+    font-family: 'Arial', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #7a9e7e;
+    background: #1e2e1f;
+    border: 1px solid #3a5a3c;
+    border-radius: 3px;
+    padding: 2px 8px;
+  }
+  h1 { font-size: 42px; font-weight: bold; color: #f0ead8; margin-bottom: 16px; line-height: 1.15; }
+  .lead { font-size: 17px; color: #9a8f7a; line-height: 1.6; }
+  .post-body { color: #c8bfaa; font-size: 16px; line-height: 1.8; }
+  .post-body h2 { font-size: 24px; color: #f0ead8; margin: 40px 0 16px; }
+  .post-body h3 { font-size: 18px; color: #c9a84c; margin: 32px 0 12px; }
+  .post-body p { margin-bottom: 20px; }
+  .post-body ul, .post-body ol { margin: 0 0 20px 24px; }
+  .post-body li { margin-bottom: 8px; }
+  .post-body strong { color: #f0ead8; }
+  .post-body code { background: #252520; color: #c9a84c; padding: 2px 6px; border-radius: 3px; font-size: 14px; }
+  .post-body table { width: 100%; border-collapse: collapse; margin-bottom: 24px; }
+  .post-body th { background: #2e3d2f; color: #7a9e7e; font-family: 'Arial', sans-serif; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; padding: 10px 14px; text-align: left; }
+  .post-body td { padding: 10px 14px; border-bottom: 1px solid #2a2a28; color: #c8bfaa; }
+  .post-body hr { border: none; border-top: 1px solid #2a2a28; margin: 40px 0; }
+</style>
