@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://refineryroots.com/sitemap-index.xml

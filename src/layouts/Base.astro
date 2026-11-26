@@ -2,8 +2,15 @@
 interface Props {
   title?: string;
   description?: string;
+  ogImage?: string;
 }
-const { title = 'Refinery Roots', description = 'Growing done properly — aroids, greenhouse, hydroponics, raised beds. Built from botany research and what actually works at the plant level.' } = Astro.props;
+const {
+  title = 'Refinery Roots',
+  description = 'Growing done properly — aroids, greenhouse, hydroponics, raised beds. Built from botany research and what actually works at the plant level.',
+  ogImage = 'https://refineryroots.com/og-default.png'
+} = Astro.props;
+const pageTitle = title === 'Refinery Roots' ? title : `${title} · Refinery Roots`;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 ---
 <!doctype html>
 <html lang="en">
@@ -11,9 +18,21 @@ const { title = 'Refinery Roots', description = 'Growing done properly — aroid
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content={description} />
-  <title>{title === 'Refinery Roots' ? title : `${title} · Refinery Roots`}</title>
+  <title>{pageTitle}</title>
+  <link rel="canonical" href={canonicalURL} />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="sitemap" href="/sitemap-index.xml" />
+  <!-- OG / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Refinery Roots" />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:url" content={canonicalURL} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={pageTitle} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImage} />
 </head>
 <body>
   <header>

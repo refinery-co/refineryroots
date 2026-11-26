@@ -5,5 +5,6 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://refineryroots.com',
+  compressHTML: true,
   integrations: [mdx(), sitemap()],
 });

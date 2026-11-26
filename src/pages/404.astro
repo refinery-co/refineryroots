@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Page Not Found — Refinery Roots">
+  <section class="wrap">
+    <p class="eyebrow">404</p>
+    <h1>Nothing growing here.</h1>
+    <p class="lead">That page doesn't exist. Try the <a href="/protocols">protocols</a>, <a href="/blog">field notes</a>, or head <a href="/">home</a>.</p>
+  </section>
+</Base>
+
+<style>
+  .wrap { padding: 96px 0; }
+  .eyebrow {
+    font-family: 'Arial', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #7a9e7e;
+    margin-bottom: 16px;
+  }
+  h1 { font-size: 48px; color: #f0ead8; margin-bottom: 20px; }
+  .lead { font-size: 16px; color: #9a8f7a; line-height: 1.6; }
+  .lead a { color: #c9a84c; text-decoration: none; }
+  .lead a:hover { text-decoration: underline; }
+</style>
