@@ -1,6 +1,7 @@
 // Syncs blog posts from the guide repo into src/blog/ before each build.
 // Keeps the site and guide repo in sync without symlinks (which Vite doesn't follow).
-import { cpSync, mkdirSync } from 'fs';
+// Gracefully skips if ../blog doesn't exist (standalone / CI deploy context).
+import { cpSync, mkdirSync, existsSync } from 'fs';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 
@@ -9,5 +10,10 @@ const src = join(__dirname, '../blog');
 const dest = join(__dirname, 'src/blog');
 
 mkdirSync(dest, { recursive: true });
-cpSync(src, dest, { recursive: true, force: true });
-console.log('[sync-blog] synced ../blog → src/blog');
+
+if (existsSync(src)) {
+  cpSync(src, dest, { recursive: true, force: true });
+  console.log('[sync-blog] synced ../blog → src/blog');
+} else {
+  console.log('[sync-blog] ../blog not found — skipping sync, using existing src/blog');
+}
