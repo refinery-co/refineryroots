@@ -71,6 +71,79 @@ const recentPosts = posts
     </section>
   )}
 
+  <!-- What I Use -->
+  <section class="gear-section">
+    <div class="gear-label">What I use</div>
+    <p class="gear-note">Products I actually run. No sponsorship, no affiliate links — just what's in the rotation and why.</p>
+    <div class="gear-list">
+
+      <div class="gear-group">
+        <div class="gear-group-name">Fertilizers</div>
+        <a href="https://tezula.com" target="_blank" rel="noopener" class="gear-item">
+          <span class="gear-name">MSU 13-3-15</span>
+          <span class="gear-why">Orchid-grade base fertilizer. Contains Ca and Mg — no separate supplement needed. Formulated for bark and inorganic media where nitrogen gets immobilized.</span>
+        </a>
+        <a href="https://tezula.com" target="_blank" rel="noopener" class="gear-item">
+          <span class="gear-name">MSU 19-4-23</span>
+          <span class="gear-why">High N/K push formula, one week per cycle. Zero magnesium — requires CALiMAGic when used. Drives new leaf emergence without sustained high-EC stress.</span>
+        </a>
+        <a href="https://www.amazon.com/General-Hydroponics-CALiMAGic-Quart/dp/B00IZ4J87U" target="_blank" rel="noopener" class="gear-item">
+          <span class="gear-name">GH CALiMAGic</span>
+          <span class="gear-why">Calcium and magnesium supplement. Mandatory with 19-4-23 (zero Mg). Used at a low maintenance dose on flush week.</span>
+        </a>
+      </div>
+
+      <div class="gear-group">
+        <div class="gear-group-name">Bio-stimulants</div>
+        <a href="https://www.tpsnutrients.com/collections/all/products/silica-gold" target="_blank" rel="noopener" class="gear-item">
+          <span class="gear-name">TPS Silica Gold</span>
+          <span class="gear-why">Silicon strengthens cell walls and activates systemic resistance. Always added first — it raises pH sharply and precipitates with calcium if added after nutrients.</span>
+        </a>
+        <a href="https://www.bloomcity.com/product/organic-liquid-seaweed-extract/" target="_blank" rel="noopener" class="gear-item">
+          <span class="gear-name">Bloom City Kelp</span>
+          <span class="gear-why">Cold-processed seaweed extract. Rich in cytokinins — the hormones that signal new leaf development. Also feeds beneficial microbes.</span>
+        </a>
+        <a href="https://www.amazon.com/General-Hydroponics-Rapidstart-Rooting-Enhancer/dp/B01DKL08TI" target="_blank" rel="noopener" class="gear-item">
+          <span class="gear-name">GH Rapidstart</span>
+          <span class="gear-why">Root hormone and amino acid blend. Promotes lateral branching and root hair density — critical in chunky inorganic media where roots need to explore large pore spaces.</span>
+        </a>
+      </div>
+
+      <div class="gear-group">
+        <div class="gear-group-name">Biologicals — fresh at pour, never pre-mixed</div>
+        <a href="https://www.amazon.com/Real-Growers-Recharge-Microbial-Amendment/dp/B00JLOXL1A" target="_blank" rel="noopener" class="gear-item">
+          <span class="gear-name">Real Growers Recharge</span>
+          <span class="gear-why">Blended mycorrhizae, Trichoderma, bacteria, humic and fulvic acids. Standalone — never mix with synthetic fertilizers. Runs weeks 4 and 5.</span>
+        </a>
+        <a href="https://www.amazon.com/Botanicare-HYDROGUARD-Bacillus-Hydroponics-Beneficial/dp/B00CBFKYZ2" target="_blank" rel="noopener" class="gear-item">
+          <span class="gear-name">Hydroguard</span>
+          <span class="gear-why">Bacillus amyloliquefaciens — colonizes root surfaces and outcompetes root pathogens. Dies in solution within 24-48hr. Added at the moment of watering.</span>
+        </a>
+        <a href="https://www.amazon.com/Plant-Success-Organics-Orca-Liquid/dp/B01M0YQLBJ" target="_blank" rel="noopener" class="gear-item">
+          <span class="gear-name">Orca</span>
+          <span class="gear-why">Liquid mycorrhizal inoculant. Standard dose 2ml/gal; 5ml on BUILD week for maximum colonization. Skip on PUSH week — high EC suppresses establishment.</span>
+        </a>
+        <a href="https://www.amazon.com/Microbe-Life-Hydroponics-FGX-Fertilizer/dp/B07BWZJN6Y" target="_blank" rel="noopener" class="gear-item">
+          <span class="gear-name">Microbe Life FGX</span>
+          <span class="gear-why">Diverse bacteria consortium including phosphate-solubilizing strains. Converts bound phosphate into plant-available form without raising applied doses.</span>
+        </a>
+      </div>
+
+      <div class="gear-group">
+        <div class="gear-group-name">Maintenance</div>
+        <a href="https://www.amazon.com/Hygrozyme-Horticultural-Enzymatic-Concentrate-fl/dp/B01N7N40KK" target="_blank" rel="noopener" class="gear-item">
+          <span class="gear-name">Hygrozyme</span>
+          <span class="gear-why">Cellulase enzyme formula. Digests dead root tissue before it becomes an anaerobic habitat for Pythium. Enzymatic — stable in solution, can be pre-mixed.</span>
+        </a>
+        <a href="https://www.sierrarnaturalscience.com/sns-209-systemic-pest-control-concentrate" target="_blank" rel="noopener" class="gear-item">
+          <span class="gear-name">SNS 209</span>
+          <span class="gear-why">Rosemary and clove oil drench. Creates a terpene environment in the root zone inhospitable to fungus gnats and root aphids. Applied preventively — not reactively.</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
 </div>
 
 </Base>
@@ -190,6 +263,47 @@ const recentPosts = posts
     padding-bottom: 1px;
   }
   .all-link:hover { border-color: var(--sage-light); }
+
+  /* Gear */
+  .gear-section { padding: 2.5rem 0 5rem; border-top: 1px solid var(--border); }
+  .gear-label {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--sage);
+    margin-bottom: 0.6rem;
+  }
+  .gear-note {
+    font-size: 0.82rem;
+    color: var(--cream-dim);
+    margin-bottom: 2rem;
+    max-width: none;
+  }
+  .gear-group { margin-bottom: 2rem; }
+  .gear-group-name {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--cream-dim);
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 0.25rem;
+  }
+  .gear-item {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    align-items: baseline;
+    gap: 1.25rem;
+    padding: 0.85rem 0;
+    border-bottom: 1px solid var(--border);
+    text-decoration: none;
+    transition: padding-left 0.2s;
+  }
+  .gear-item:last-child { border-bottom: none; }
+  .gear-item:hover { padding-left: 0.4rem; }
+  .gear-name { font-size: 0.9rem; font-weight: 600; color: var(--cream); }
+  .gear-item:hover .gear-name { color: var(--sage-light); }
+  .gear-why { font-size: 0.82rem; color: var(--cream-dim); line-height: 1.55; }
 
   @media (max-width: 540px) {
     .nav-item { grid-template-columns: 1fr 20px; }
