@@ -1,0 +1,31 @@
+---
+import Base from '../../../layouts/Base.astro';
+---
+<Base title="Plant Care" description="Nutrient protocols, watering science, and biological soil amendment systems for tropical aroids and collector plants.">
+  <div class="container" style="padding-top: 3rem; padding-bottom: 6rem;">
+    <p class="eyebrow"><a href="/plants">Plants</a> → Plant Care</p>
+    <h1>Plant Care</h1>
+    <p>Science-backed protocols for tropical aroids, carnivorous plants, and everything in between.</p>
+    <hr />
+    <div class="care-grid">
+      <a href="/plants/plant-care/fertilizer-mixes" class="care-card">
+        <div class="care-icon">🧪</div>
+        <h2>Fertilizer Mixes</h2>
+        <p>6-week rotation — MSU orchid fertilizers, biological amendments, enzyme maintenance. Interactive mix builder with ingredient science.</p>
+        <span class="care-link">View mixes →</span>
+      </a>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .eyebrow { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--sage); margin-bottom: 1rem; }
+  .eyebrow a { color: var(--sage-light); }
+  .care-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+  .care-card { display: block; background: var(--charcoal-mid); border: 1px solid var(--border); border-radius: 8px; padding: 1.75rem; text-decoration: none; transition: border-color 0.2s; }
+  .care-card:hover { border-color: var(--sage); }
+  .care-icon { font-size: 2rem; margin-bottom: 1rem; }
+  .care-card h2 { font-size: 1.3rem; margin-bottom: 0.5rem; color: var(--cream); }
+  .care-card p { font-size: 0.88rem; color: var(--cream-dim); max-width: none; margin-bottom: 1rem; }
+  .care-link { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--sage-light); }
+</style>

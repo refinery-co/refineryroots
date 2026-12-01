@@ -1,0 +1,1027 @@
+---
+import Base from '../../../layouts/Base.astro';
+---
+
+<Base
+  title="Fertilizer Mixes"
+  description="Six-week nutrient rotation for tropical aroids. MSU orchid fertilizers, biological soil amendments, and enzyme maintenance — with the science behind each ingredient."
+>
+
+<div class="fm-page">
+
+  <!-- Breadcrumb -->
+  <div class="container breadcrumb">
+    <a href="/plants">Plants</a>
+    <span>→</span>
+    <a href="/plants/plant-care">Plant Care</a>
+    <span>→</span>
+    <span class="current">Fertilizer Mixes</span>
+  </div>
+
+  <!-- Hero -->
+  <div class="container hero">
+    <p class="eyebrow">6-Week Rotation · Per Gallon RO/DI</p>
+    <h1>Fertilizer Mixes</h1>
+    <p class="lead">Built around Tezula MSU orchid fertilizers and biological soil amendments. Each week has a job — feed, push, clean, build, or flush — and the science behind that order matters.</p>
+  </div>
+
+  <!-- Week Selector -->
+  <div class="week-selector-wrap">
+    <div class="container">
+      <div class="week-tabs" role="tablist">
+        <button class="week-tab active" data-week="base"       style="--wc: #c9a84c" role="tab" aria-selected="true">
+          <span class="tab-num">1–2</span>
+          <span class="tab-name">BASE</span>
+        </button>
+        <button class="week-tab" data-week="push"       style="--wc: #dc8c37" role="tab">
+          <span class="tab-num">3</span>
+          <span class="tab-name">PUSH</span>
+        </button>
+        <button class="week-tab" data-week="treat"      style="--wc: #a064dc" role="tab">
+          <span class="tab-num">4</span>
+          <span class="tab-name">TREAT</span>
+        </button>
+        <button class="week-tab" data-week="build"      style="--wc: #48c774" role="tab">
+          <span class="tab-num">5</span>
+          <span class="tab-name">BUILD</span>
+        </button>
+        <button class="week-tab" data-week="basewater"  style="--wc: #50a0e6" role="tab">
+          <span class="tab-num">6</span>
+          <span class="tab-name">BASE WATER</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mix Panels -->
+  <div class="container mix-panels">
+
+    <!-- BASE -->
+    <div class="mix-panel active" id="panel-base">
+      <div class="mix-header" style="--wc: #c9a84c">
+        <div>
+          <div class="mix-week-label">Weeks 1 &amp; 2</div>
+          <h2 class="mix-title">Base Mix</h2>
+          <p class="mix-sub">MSU 13-3-15 · Balanced feed, year-round foundation</p>
+        </div>
+        <div class="mix-note">No CALiMAGic — 13-3-15 already contains Ca + Mg</div>
+      </div>
+      <div class="mix-body">
+        <div class="mix-col">
+          <div class="col-label">Mix Sequence</div>
+          <div class="ingredient-list">
+            <div class="ingredient-row" data-ing="tap-conditioner">
+              <span class="step">1</span>
+              <span class="dose">0.1ml</span>
+              <span class="ing-name">Tap Conditioner</span>
+              <button class="why-btn" aria-label="Why">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="silica">
+              <span class="step">2</span>
+              <span class="dose">3ml</span>
+              <span class="ing-name">TPS Silica Gold</span>
+              <button class="why-btn" aria-label="Why">?</button>
+            </div>
+            <div class="wait-bar">⏱ WAIT 30 MINUTES before continuing</div>
+            <div class="ingredient-row" data-ing="msu-13315">
+              <span class="step">3</span>
+              <span class="dose">½ tsp</span>
+              <span class="ing-name">MSU 13-3-15</span>
+              <button class="why-btn" aria-label="Why">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="kelp">
+              <span class="step">4</span>
+              <span class="dose">2ml</span>
+              <span class="ing-name">Bloom City Kelp</span>
+              <button class="why-btn" aria-label="Why">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="rapidstart">
+              <span class="step">5</span>
+              <span class="dose">1ml</span>
+              <span class="ing-name">GH Rapidstart</span>
+              <button class="why-btn" aria-label="Why">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="sns209">
+              <span class="step">6</span>
+              <span class="dose">8ml</span>
+              <span class="ing-name">SNS 209</span>
+              <button class="why-btn" aria-label="Why">?</button>
+            </div>
+            <div class="ph-bar">pH → 6.0</div>
+          </div>
+          <div class="pour-section">
+            <div class="pour-label">AT POUR — FRESH ONLY — NEVER PRE-MIX</div>
+            <div class="ingredient-row pour" data-ing="hydroguard">
+              <span class="step">+</span>
+              <span class="dose">2ml</span>
+              <span class="ing-name">Hydroguard</span>
+              <button class="why-btn" aria-label="Why">?</button>
+            </div>
+            <div class="ingredient-row pour" data-ing="fgx">
+              <span class="step">+</span>
+              <span class="dose">1.5ml</span>
+              <span class="ing-name">Microbe Life FGX</span>
+              <button class="why-btn" aria-label="Why">?</button>
+            </div>
+            <div class="ingredient-row pour" data-ing="orca">
+              <span class="step">+</span>
+              <span class="dose">2ml</span>
+              <span class="ing-name">Orca</span>
+              <button class="why-btn" aria-label="Why">?</button>
+            </div>
+          </div>
+        </div>
+        <div class="science-col" id="science-base">
+          <div class="science-placeholder">
+            <p>Tap any <strong>?</strong> to see the science behind that ingredient.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PUSH -->
+    <div class="mix-panel" id="panel-push">
+      <div class="mix-header" style="--wc: #dc8c37">
+        <div>
+          <div class="mix-week-label">Week 3</div>
+          <h2 class="mix-title">Push Mix</h2>
+          <p class="mix-sub">MSU 19-4-23 · High N/K push — drives new growth</p>
+        </div>
+        <div class="mix-note warn">⚠ CALiMAGic mandatory — 19-4-23 has zero Mg</div>
+      </div>
+      <div class="mix-body">
+        <div class="mix-col">
+          <div class="col-label">Mix Sequence</div>
+          <div class="ingredient-list">
+            <div class="ingredient-row" data-ing="tap-conditioner">
+              <span class="step">1</span><span class="dose">0.1ml</span><span class="ing-name">Tap Conditioner</span><button class="why-btn">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="silica">
+              <span class="step">2</span><span class="dose">3ml</span><span class="ing-name">TPS Silica Gold</span><button class="why-btn">?</button>
+            </div>
+            <div class="wait-bar">⏱ WAIT 30 MINUTES before continuing</div>
+            <div class="ingredient-row" data-ing="msu-19423">
+              <span class="step">3</span><span class="dose">¼ tsp</span><span class="ing-name">MSU 19-4-23</span><button class="why-btn">?</button>
+            </div>
+            <div class="ingredient-row mandatory" data-ing="calimagic">
+              <span class="step">4</span><span class="dose">2ml</span><span class="ing-name">GH CALiMAGic</span><button class="why-btn">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="kelp">
+              <span class="step">5</span><span class="dose">2ml</span><span class="ing-name">Bloom City Kelp</span><button class="why-btn">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="rapidstart">
+              <span class="step">6</span><span class="dose">1ml</span><span class="ing-name">GH Rapidstart</span><button class="why-btn">?</button>
+            </div>
+            <div class="ph-bar">pH → 6.0</div>
+          </div>
+          <div class="no-pour-note">No biologicals this week — high EC interferes with mycorrhizal establishment.</div>
+        </div>
+        <div class="science-col" id="science-push">
+          <div class="science-placeholder"><p>Tap any <strong>?</strong> to see the science behind that ingredient.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TREAT -->
+    <div class="mix-panel" id="panel-treat">
+      <div class="mix-header" style="--wc: #a064dc">
+        <div>
+          <div class="mix-week-label">Week 4</div>
+          <h2 class="mix-title">Treat Mix</h2>
+          <p class="mix-sub">Recharge + Hygrozyme · Organic cycling + enzyme clean</p>
+        </div>
+        <div class="mix-note">No MSU this week — Recharge is standalone</div>
+      </div>
+      <div class="mix-body">
+        <div class="mix-col">
+          <div class="col-label">Mix Sequence</div>
+          <div class="ingredient-list">
+            <div class="ingredient-row" data-ing="tap-conditioner">
+              <span class="step">1</span><span class="dose">0.1ml</span><span class="ing-name">Tap Conditioner</span><button class="why-btn">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="silica">
+              <span class="step">2</span><span class="dose">3ml</span><span class="ing-name">TPS Silica Gold</span><button class="why-btn">?</button>
+            </div>
+            <div class="wait-bar">⏱ WAIT 30 MINUTES before continuing</div>
+            <div class="ingredient-row" data-ing="recharge">
+              <span class="step">3</span><span class="dose">½ tsp</span><span class="ing-name">Recharge</span><button class="why-btn">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="kelp">
+              <span class="step">4</span><span class="dose">5ml</span><span class="ing-name">Bloom City Kelp</span><button class="why-btn">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="rapidstart">
+              <span class="step">5</span><span class="dose">1ml</span><span class="ing-name">GH Rapidstart</span><button class="why-btn">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="hygrozyme">
+              <span class="step">6</span><span class="dose">2ml</span><span class="ing-name">Hygrozyme</span><button class="why-btn">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="sns209">
+              <span class="step">7</span><span class="dose">8ml</span><span class="ing-name">SNS 209</span><button class="why-btn">?</button>
+            </div>
+            <div class="ph-bar">pH → 6.0</div>
+          </div>
+          <div class="pour-section">
+            <div class="pour-label">AT POUR — FRESH ONLY — NEVER PRE-MIX</div>
+            <div class="ingredient-row pour" data-ing="hydroguard"><span class="step">+</span><span class="dose">2ml</span><span class="ing-name">Hydroguard</span><button class="why-btn">?</button></div>
+            <div class="ingredient-row pour" data-ing="fgx"><span class="step">+</span><span class="dose">1.5ml</span><span class="ing-name">Microbe Life FGX</span><button class="why-btn">?</button></div>
+            <div class="ingredient-row pour" data-ing="orca"><span class="step">+</span><span class="dose">2ml</span><span class="ing-name">Orca</span><button class="why-btn">?</button></div>
+          </div>
+        </div>
+        <div class="science-col" id="science-treat">
+          <div class="science-placeholder"><p>Tap any <strong>?</strong> to see the science behind that ingredient.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BUILD -->
+    <div class="mix-panel" id="panel-build">
+      <div class="mix-header" style="--wc: #48c774">
+        <div>
+          <div class="mix-week-label">Week 5</div>
+          <h2 class="mix-title">Build Mix</h2>
+          <p class="mix-sub">Heavy mycorrhizal inoculation · Double Orca dose</p>
+        </div>
+        <div class="mix-note">Orca at 5ml — heavy dose, best after repot or recovery</div>
+      </div>
+      <div class="mix-body">
+        <div class="mix-col">
+          <div class="col-label">Mix Sequence</div>
+          <div class="ingredient-list">
+            <div class="ingredient-row" data-ing="tap-conditioner">
+              <span class="step">1</span><span class="dose">0.1ml</span><span class="ing-name">Tap Conditioner</span><button class="why-btn">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="silica">
+              <span class="step">2</span><span class="dose">3ml</span><span class="ing-name">TPS Silica Gold</span><button class="why-btn">?</button>
+            </div>
+            <div class="wait-bar">⏱ WAIT 30 MINUTES before continuing</div>
+            <div class="ingredient-row" data-ing="kelp">
+              <span class="step">3</span><span class="dose">5ml</span><span class="ing-name">Bloom City Kelp</span><button class="why-btn">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="recharge">
+              <span class="step">4</span><span class="dose">½ tsp</span><span class="ing-name">Recharge</span><button class="why-btn">?</button>
+            </div>
+            <div class="ph-bar">pH → 6.0</div>
+          </div>
+          <div class="pour-section">
+            <div class="pour-label">AT POUR — FRESH ONLY — NEVER PRE-MIX</div>
+            <div class="ingredient-row pour heavy" data-ing="orca"><span class="step">+</span><span class="dose">5ml ↑</span><span class="ing-name">Orca</span><button class="why-btn">?</button></div>
+            <div class="ingredient-row pour" data-ing="hydroguard"><span class="step">+</span><span class="dose">2ml</span><span class="ing-name">Hydroguard</span><button class="why-btn">?</button></div>
+            <div class="ingredient-row pour" data-ing="fgx"><span class="step">+</span><span class="dose">1.5ml</span><span class="ing-name">Microbe Life FGX</span><button class="why-btn">?</button></div>
+          </div>
+        </div>
+        <div class="science-col" id="science-build">
+          <div class="science-placeholder"><p>Tap any <strong>?</strong> to see the science behind that ingredient.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BASE WATER -->
+    <div class="mix-panel" id="panel-basewater">
+      <div class="mix-header" style="--wc: #50a0e6">
+        <div>
+          <div class="mix-week-label">Week 6</div>
+          <h2 class="mix-title">Base Water</h2>
+          <p class="mix-sub">Salt flush · Enzyme clean · Stands 3-7 days in can</p>
+        </div>
+        <div class="mix-note">No silica · No biologicals · Safe to pre-mix</div>
+      </div>
+      <div class="mix-body">
+        <div class="mix-col">
+          <div class="col-label">Mix Sequence</div>
+          <div class="ingredient-list">
+            <div class="ingredient-row" data-ing="tap-conditioner">
+              <span class="step">1</span><span class="dose">0.1ml</span><span class="ing-name">Tap Conditioner</span><button class="why-btn">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="calimagic">
+              <span class="step">2</span><span class="dose">1ml</span><span class="ing-name">GH CALiMAGic</span><button class="why-btn">?</button>
+            </div>
+            <div class="ingredient-row" data-ing="hygrozyme">
+              <span class="step">3</span><span class="dose">2ml</span><span class="ing-name">Hygrozyme</span><button class="why-btn">?</button>
+            </div>
+            <div class="ph-bar">pH → 6.0</div>
+          </div>
+          <div class="no-pour-note">Enzyme-stable mix — no live organisms. Safe to stand in watering can 3-7 days. No silica (polymerizes in standing water).</div>
+        </div>
+        <div class="science-col" id="science-basewater">
+          <div class="science-placeholder"><p>Tap any <strong>?</strong> to see the science behind that ingredient.</p></div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /mix-panels -->
+
+  <!-- Ingredient Science Library -->
+  <div class="container science-library">
+    <h2>Ingredient Science</h2>
+    <p>What each product actually does at the plant and soil biology level.</p>
+    <div class="ing-cards">
+
+      <div class="ing-card" id="ing-silica">
+        <div class="ing-card-header" style="--ic: #c9a84c">
+          <span class="ing-type">Structural</span>
+          <h3>TPS Silica Gold</h3>
+          <span class="ing-dose">3ml/gal · Foliar: 8ml</span>
+        </div>
+        <div class="ing-card-body">
+          <p>Silicon deposits in epidermal cell walls, increasing mechanical resistance to fungal penetration and piercing insects. Also activates salicylic acid pathways — the plant's systemic resistance signal.</p>
+          <div class="ing-rules">
+            <div class="rule"><strong>Always first.</strong> Silica raises pH sharply. Add before nutrients or it will precipitate with calcium. Wait 30 minutes to let pH stabilize before continuing.</div>
+            <div class="rule"><strong>Skip on BASE WATER week.</strong> Silica polymerizes in standing water over 24-48hr, forming insoluble gels.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ing-card" id="ing-msu-13315">
+        <div class="ing-card-header" style="--ic: #c9a84c">
+          <span class="ing-type">Fertilizer</span>
+          <h3>MSU 13-3-15</h3>
+          <span class="ing-dose">½ tsp/gal · Weeks 1-2</span>
+        </div>
+        <div class="ing-card-body">
+          <p>Orchid-grade fertilizer formulated for bark and inorganic media. Contains chelated micronutrients including calcium and magnesium — eliminating the need for CALiMAGic on base weeks. The 13% nitrogen is forgiving at the standard dose and compensates for nitrogen immobilization in Orchiata bark mixes.</p>
+          <div class="ing-rules">
+            <div class="rule"><strong>No CALiMAGic needed.</strong> Ca and Mg are built in.</div>
+            <div class="rule"><strong>Pine bark note.</strong> Bark consumes 10-15% of available N during decomposition. 13-3-15 is calibrated for this.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ing-card" id="ing-msu-19423">
+        <div class="ing-card-header" style="--ic: #dc8c37">
+          <span class="ing-type">Fertilizer · Push</span>
+          <h3>MSU 19-4-23</h3>
+          <span class="ing-dose">¼ tsp/gal · Week 3 only</span>
+        </div>
+        <div class="ing-card-body">
+          <p>High nitrogen (19%) and potassium (23%) formula designed to drive vigorous vegetative growth. Used one week per cycle to push new leaf emergence without sustained high-EC stress. Contains zero magnesium — which is the only reason CALiMAGic is mandatory on this week.</p>
+          <div class="ing-rules">
+            <div class="rule warn"><strong>CALiMAGic mandatory.</strong> Zero Mg in this formula. Plants will show interveinal chlorosis within 1-2 waterings without it.</div>
+            <div class="rule"><strong>One week only.</strong> Consecutive push weeks cause salt stress and suppress the microbiome.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ing-card" id="ing-calimagic">
+        <div class="ing-card-header" style="--ic: #dc8c37">
+          <span class="ing-type">Calcium / Magnesium</span>
+          <h3>GH CALiMAGic</h3>
+          <span class="ing-dose">2ml/gal (Push) · 1ml/gal (Base Water)</span>
+        </div>
+        <div class="ing-card-body">
+          <p>Calcium nitrate and magnesium chelate supplement. Calcium is critical for cell wall integrity and tip growth; magnesium is the central atom in every chlorophyll molecule. 19-4-23 contains neither, making deficiency rapid without supplementation.</p>
+          <div class="ing-rules">
+            <div class="rule"><strong>Not needed with 13-3-15.</strong> Base formula already contains Ca + Mg. Adding more risks lockout.</div>
+            <div class="rule"><strong>Base Water week:</strong> 1ml/gal to maintain baseline Ca during the flush, not a feeding dose.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ing-card" id="ing-kelp">
+        <div class="ing-card-header" style="--ic: #7a9e7e">
+          <span class="ing-type">Bio-stimulant</span>
+          <h3>Bloom City Kelp</h3>
+          <span class="ing-dose">2ml/gal (Base/Push) · 5ml/gal (Treat/Build)</span>
+        </div>
+        <div class="ing-card-body">
+          <p>Cold-processed kelp extract rich in cytokinins — plant hormones that promote cell division and delay senescence. Cytokinins are produced in root tips and signal the shoot to develop new leaves. Kelp also provides 60+ trace minerals and alginic acid, which improves soil structure and feeds beneficial microbes.</p>
+          <div class="ing-rules">
+            <div class="rule"><strong>Higher dose on organic weeks.</strong> 5ml on TREAT and BUILD weeks — no synthetic nutrients competing, so microbes can process the full kelp carbon.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ing-card" id="ing-rapidstart">
+        <div class="ing-card-header" style="--ic: #7a9e7e">
+          <span class="ing-type">Root stimulant</span>
+          <h3>GH Rapidstart</h3>
+          <span class="ing-dose">1ml/gal · Most weeks</span>
+        </div>
+        <div class="ing-card-body">
+          <p>Hormone and amino acid blend that promotes lateral root branching and root hair density. More root surface area means greater nutrient and water uptake efficiency. Particularly useful for aroids adapting to chunky inorganic media where roots need to explore larger pore spaces.</p>
+        </div>
+      </div>
+
+      <div class="ing-card" id="ing-recharge">
+        <div class="ing-card-header" style="--ic: #a064dc">
+          <span class="ing-type">Organic amendment</span>
+          <h3>Real Growers Recharge</h3>
+          <span class="ing-dose">½ tsp/gal · Weeks 4 & 5</span>
+        </div>
+        <div class="ing-card-body">
+          <p>Blended mycorrhizae, Trichoderma, beneficial bacteria, humic acid, fulvic acid, and kelp. Humic and fulvic acids chelate bound minerals, making them plant-available, and feed soil biology. Cycling organics monthly keeps the microbiome diverse — which is exactly what Daryl Vendible's IAS 2023 protocol is designed around.</p>
+          <div class="ing-rules">
+            <div class="rule warn"><strong>Never mix with synthetic fertilizers.</strong> Recharge biology is killed by high EC / salt concentration. It is standalone.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ing-card" id="ing-hygrozyme">
+        <div class="ing-card-header" style="--ic: #50a0e6">
+          <span class="ing-type">Enzyme · New addition</span>
+          <h3>Hygrozyme</h3>
+          <span class="ing-dose">2ml/gal · Weeks 4 & 6</span>
+        </div>
+        <div class="ing-card-body">
+          <p>Concentrated cellulase enzyme formula. Cellulase catalyzes the breakdown of cellulose — the structural polymer in dead root material. By continuously digesting spent root tissue, Hygrozyme prevents it from becoming an anaerobic habitat for root pathogens like Pythium and Fusarium. Unlike live biologicals, enzymes are stable in solution.</p>
+          <div class="ing-rules">
+            <div class="rule"><strong>Enzyme-stable.</strong> Not a live organism — can be pre-mixed and stands in solution. Safe in the watering can.</div>
+            <div class="rule"><strong>TREAT week:</strong> cleans root zone during the organic cycling week.</div>
+            <div class="rule"><strong>BASE WATER week:</strong> breaks down debris during the salt flush — exits with the flush water.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ing-card" id="ing-sns209">
+        <div class="ing-card-header" style="--ic: #7a9e7e">
+          <span class="ing-type">IPM · Preventive</span>
+          <h3>SNS 209</h3>
+          <span class="ing-dose">8ml/gal · Weeks 1-2, 4</span>
+        </div>
+        <div class="ing-card-body">
+          <p>Rosemary and clove oil extract used as a systemic preventive drench. Creates a terpene environment in the root zone that is inhospitable to fungus gnats, shore flies, and root aphids. Applied as a standard part of the base and treat rotations — not as an emergency response.</p>
+          <div class="ing-rules">
+            <div class="rule"><strong>Not on PUSH week.</strong> High EC already present — skip the extra EC load.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ing-card" id="ing-hydroguard">
+        <div class="ing-card-header" style="--ic: #48c774">
+          <span class="ing-type">Beneficial bacteria · AT POUR</span>
+          <h3>Hydroguard</h3>
+          <span class="ing-dose">2ml/gal · AT POUR — never pre-mix</span>
+        </div>
+        <div class="ing-card-body">
+          <p><em>Bacillus amyloliquefaciens</em> — a beneficial bacteria strain that colonizes root surfaces and outcompetes root pathogens through resource competition and direct antifungal compound production. It consumes dissolved oxygen in standing water and dies within 24-48 hours without active root zone delivery.</p>
+          <div class="ing-rules">
+            <div class="rule warn"><strong>Fresh at pour only.</strong> Live organism — dies in solution within 24-48hr. Add directly to the watering can, water within 1 hour.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ing-card" id="ing-fgx">
+        <div class="ing-card-header" style="--ic: #48c774">
+          <span class="ing-type">Beneficial microbes · AT POUR</span>
+          <h3>Microbe Life FGX</h3>
+          <span class="ing-dose">1.5ml/gal · AT POUR — never pre-mix</span>
+        </div>
+        <div class="ing-card-body">
+          <p>Diverse consortium of beneficial bacteria and fungi including multiple <em>Bacillus</em> strains and phosphate-solubilizing bacteria. Phosphate-solubilizing microbes convert bound phosphate in the substrate into plant-available orthophosphate — increasing effective P availability without raising applied doses.</p>
+          <div class="ing-rules">
+            <div class="rule warn"><strong>Fresh at pour only.</strong> Live microbes — same stability window as Hydroguard. Never pre-mix or store in solution.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ing-card" id="ing-orca">
+        <div class="ing-card-header" style="--ic: #48c774">
+          <span class="ing-type">Mycorrhizae · AT POUR</span>
+          <h3>Orca</h3>
+          <span class="ing-dose">2ml/gal standard · 5ml/gal BUILD week · AT POUR</span>
+        </div>
+        <div class="ing-card-body">
+          <p>Liquid mycorrhizal inoculant containing <em>Glomus intraradices</em> and other endomycorrhizal species. Mycorrhizae form symbiotic networks with root cells, extending effective root reach by 100-1000× and exchanging phosphorus and water for plant sugars. The 5ml heavy dose on BUILD week saturates the root zone for maximum colonization.</p>
+          <div class="ing-rules">
+            <div class="rule warn"><strong>Fresh at pour only.</strong> Mycorrhizal spores degrade with EC drift and pH shift in solution. Add at the last moment.</div>
+            <div class="rule"><strong>At repot:</strong> 5ml direct on exposed roots. Skip on PUSH week — high EC suppresses colonization.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ing-card" id="ing-tap-conditioner">
+        <div class="ing-card-header" style="--ic: #c8bfa8">
+          <span class="ing-type">Water treatment</span>
+          <h3>Tap Conditioner</h3>
+          <span class="ing-dose">0.1ml/gal · Always first</span>
+        </div>
+        <div class="ing-card-body">
+          <p>Neutralizes chlorine and chloramines present in municipal tap water. Chlorine and chloramines are bactericidal at concentrations used in tap water — they will kill Hydroguard, FGX, and Orca before those biologicals reach the root zone. Even with RO/DI water, 0.1ml is a safe standard to run every session.</p>
+          <div class="ing-rules">
+            <div class="rule"><strong>Always the first ingredient.</strong> Added before anything else so the water is safe for biology by the time biologicals go in.</div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /ing-cards -->
+  </div><!-- /science-library -->
+
+</div><!-- /fm-page -->
+
+</Base>
+
+<style>
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding-top: 2rem;
+    padding-bottom: 0;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--cream-dim);
+  }
+  .breadcrumb a { color: var(--sage-light); }
+  .breadcrumb .current { color: var(--cream-dim); }
+
+  .hero { padding: 2.5rem 0 3rem; }
+  .eyebrow {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--sage);
+    margin-bottom: 0.75rem;
+  }
+  .hero h1 { margin-bottom: 1rem; }
+  .lead { font-size: 1.1rem; max-width: 60ch; color: var(--cream-dim); }
+
+  /* ── Week Selector ── */
+  .week-selector-wrap {
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    background: var(--charcoal-mid);
+    position: sticky;
+    top: 61px;
+    z-index: 90;
+  }
+  .week-tabs {
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .week-tabs::-webkit-scrollbar { display: none; }
+
+  .week-tab {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.9rem 1.4rem;
+    border: none;
+    background: none;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s;
+    white-space: nowrap;
+    gap: 0.15rem;
+  }
+  .week-tab:hover { background: rgba(255,255,255,0.03); }
+  .week-tab.active {
+    border-bottom-color: var(--wc);
+    background: rgba(255,255,255,0.04);
+  }
+  .tab-num {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--cream-dim);
+  }
+  .tab-name {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: var(--cream);
+  }
+  .week-tab.active .tab-name { color: var(--wc); }
+
+  /* ── Mix Panels ── */
+  .mix-panels { padding: 2.5rem 0; }
+
+  .mix-panel { display: none; }
+  .mix-panel.active { display: block; }
+
+  .mix-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .mix-week-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--wc);
+    margin-bottom: 0.4rem;
+  }
+  .mix-title {
+    font-size: 2rem;
+    color: var(--cream);
+    margin: 0 0 0.5rem;
+  }
+  .mix-sub { color: var(--cream-dim); font-size: 0.95rem; margin: 0; }
+  .mix-note {
+    font-size: 0.8rem;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--wc);
+    padding: 0.6rem 1rem;
+    border-radius: 4px;
+    color: var(--cream-dim);
+    white-space: nowrap;
+    align-self: center;
+    flex-shrink: 0;
+  }
+  .mix-note.warn { border-left-color: #dc8c37; color: #dc8c37; }
+
+  .mix-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+  }
+
+  .col-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--sage);
+    margin-bottom: 0.75rem;
+  }
+
+  /* ── Ingredient Rows ── */
+  .ingredient-list { margin-bottom: 1.5rem; }
+
+  .ingredient-row {
+    display: grid;
+    grid-template-columns: 24px 72px 1fr 28px;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    transition: background 0.15s;
+    border-radius: 3px;
+  }
+  .ingredient-row:hover { background: rgba(255,255,255,0.03); }
+  .ingredient-row.active-ing { background: rgba(255,255,255,0.05); }
+
+  .step { font-size: 0.7rem; color: var(--cream-dim); text-align: center; }
+
+  .dose {
+    font-family: var(--font-mono);
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--gold);
+    text-align: right;
+  }
+
+  .ing-name { font-size: 0.9rem; color: var(--cream); }
+
+  .ingredient-row.pour .dose  { color: #50c4c0; }
+  .ingredient-row.pour .ing-name { color: #50c4c0; }
+  .ingredient-row.heavy .dose { color: #48c774; font-size: 1rem; }
+  .ingredient-row.mandatory .dose { color: #dc8c37; }
+
+  .why-btn {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid var(--border);
+    color: var(--cream-dim);
+    font-size: 0.7rem;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s;
+    flex-shrink: 0;
+  }
+  .why-btn:hover { background: var(--sage); color: var(--charcoal); border-color: var(--sage); }
+
+  .wait-bar {
+    background: rgba(220, 140, 55, 0.08);
+    border: 1px solid rgba(220, 140, 55, 0.2);
+    border-radius: 4px;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #dc8c37;
+    margin: 0.25rem 0;
+    text-align: center;
+  }
+
+  .ph-bar {
+    background: rgba(80, 160, 230, 0.07);
+    border: 1px solid rgba(80, 160, 230, 0.15);
+    border-radius: 4px;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.85rem;
+    font-family: var(--font-mono);
+    color: #50a0e6;
+    margin-top: 0.5rem;
+    text-align: center;
+    letter-spacing: 0.05em;
+  }
+
+  .pour-section { margin-top: 1rem; }
+  .pour-label {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #50c4c0;
+    padding: 0.5rem 0 0.4rem;
+    border-top: 1px solid rgba(80, 196, 192, 0.2);
+  }
+
+  .no-pour-note {
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    background: rgba(255,255,255,0.03);
+    border-radius: 4px;
+    font-size: 0.82rem;
+    color: var(--cream-dim);
+    border: 1px solid var(--border);
+  }
+
+  /* ── Science Column ── */
+  .science-col {
+    position: sticky;
+    top: 130px;
+  }
+  .science-placeholder {
+    padding: 2rem;
+    background: var(--charcoal-mid);
+    border: 1px dashed var(--border);
+    border-radius: 6px;
+    text-align: center;
+    color: var(--cream-dim);
+  }
+  .science-placeholder p { max-width: none; margin: 0; font-size: 0.9rem; }
+
+  .science-card {
+    background: var(--charcoal-mid);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    animation: fadeIn 0.2s ease;
+  }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+  .sc-header {
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .sc-type {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--science-color, var(--sage));
+    display: block;
+    margin-bottom: 0.4rem;
+  }
+  .sc-name { font-size: 1.3rem; margin: 0 0 0.3rem; color: var(--cream); }
+  .sc-dose { font-family: var(--font-mono); font-size: 0.8rem; color: var(--cream-dim); }
+
+  .sc-body { padding: 1.25rem 1.5rem; }
+  .sc-body p { font-size: 0.88rem; line-height: 1.6; color: var(--cream-dim); max-width: none; }
+  .sc-rule {
+    margin-top: 0.75rem;
+    padding: 0.6rem 0.75rem;
+    background: rgba(255,255,255,0.03);
+    border-left: 2px solid var(--science-color, var(--sage));
+    border-radius: 2px;
+    font-size: 0.82rem;
+    color: var(--cream-dim);
+  }
+  .sc-rule.warn { border-left-color: #dc8c37; color: #dc8c37; }
+
+  /* ── Science Library ── */
+  .science-library { padding-bottom: 4rem; }
+  .science-library h2 { margin-bottom: 0.5rem; }
+
+  .ing-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.25rem;
+    margin-top: 2rem;
+  }
+
+  .ing-card {
+    background: var(--charcoal-mid);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+  .ing-card:hover { border-color: rgba(122, 158, 126, 0.3); }
+
+  .ing-card-header {
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid var(--border);
+    border-left: 3px solid var(--ic, var(--sage));
+  }
+  .ing-type {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--ic, var(--sage));
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  .ing-card-header h3 { font-size: 1rem; color: var(--cream); margin: 0 0 0.3rem; }
+  .ing-dose { font-family: var(--font-mono); font-size: 0.75rem; color: var(--cream-dim); }
+
+  .ing-card-body { padding: 1rem 1.25rem; }
+  .ing-card-body p { font-size: 0.84rem; line-height: 1.6; color: var(--cream-dim); max-width: none; margin-bottom: 0.75rem; }
+  .ing-rules { display: flex; flex-direction: column; gap: 0.5rem; }
+  .rule {
+    padding: 0.5rem 0.75rem;
+    background: rgba(255,255,255,0.03);
+    border-left: 2px solid var(--border);
+    border-radius: 2px;
+    font-size: 0.8rem;
+    color: var(--cream-dim);
+  }
+  .rule.warn { border-left-color: #dc8c37; color: #dc8c37; }
+
+  @media (max-width: 700px) {
+    .mix-body { grid-template-columns: 1fr; }
+    .science-col { position: static; }
+    .mix-header { flex-direction: column; }
+    .mix-note { white-space: normal; }
+    .ingredient-row { grid-template-columns: 20px 60px 1fr 24px; gap: 0.5rem; }
+  }
+</style>
+
+<script>
+const SCIENCE = {
+  'tap-conditioner': {
+    color: '#c8bfa8',
+    type: 'Water Treatment',
+    name: 'Tap Conditioner',
+    dose: '0.1ml/gal · Always first',
+    body: 'Neutralizes chlorine and chloramines in municipal tap water. These are bactericidal at tap concentrations — they will kill Hydroguard, FGX, and Orca before those biologicals reach the root zone.',
+    rules: [{ text: 'Always the first ingredient. Water must be safe for biology before biologicals go in.', warn: false }]
+  },
+  'silica': {
+    color: '#c9a84c',
+    type: 'Structural',
+    name: 'TPS Silica Gold',
+    dose: '3ml/gal · Foliar: 8ml',
+    body: 'Silicon deposits in epidermal cell walls, increasing mechanical resistance to fungal penetration and piercing insects. Also activates salicylic acid pathways — the plant\'s systemic resistance signal.',
+    rules: [
+      { text: 'Always second, before any nutrients. Silica raises pH sharply and will precipitate with calcium if added after.', warn: false },
+      { text: 'Skip on BASE WATER week — polymerizes in standing water over 24-48hr.', warn: false }
+    ]
+  },
+  'msu-13315': {
+    color: '#c9a84c',
+    type: 'Fertilizer · Base',
+    name: 'MSU 13-3-15',
+    dose: '½ tsp/gal · Weeks 1-2',
+    body: 'Orchid-grade fertilizer for bark and inorganic media. Contains chelated Ca and Mg — no CALiMAGic needed. The 13% N compensates for nitrogen immobilization in Orchiata bark mixes (bark consumes 10-15% of available N during decomposition).',
+    rules: [{ text: 'No CALiMAGic needed — Ca and Mg are built in.', warn: false }]
+  },
+  'msu-19423': {
+    color: '#dc8c37',
+    type: 'Fertilizer · Push',
+    name: 'MSU 19-4-23',
+    dose: '¼ tsp/gal · Week 3 only',
+    body: 'High N (19%) and K (23%) formula drives vigorous vegetative growth. Used one week per cycle. Contains zero magnesium — the reason CALiMAGic is mandatory this week.',
+    rules: [
+      { text: '⚠ CALiMAGic mandatory — zero Mg in this formula. Interveinal chlorosis within 1-2 waterings without it.', warn: true },
+      { text: 'One week only. Consecutive push weeks cause salt stress and suppress the microbiome.', warn: false }
+    ]
+  },
+  'calimagic': {
+    color: '#dc8c37',
+    type: 'Cal/Mag Supplement',
+    name: 'GH CALiMAGic',
+    dose: '2ml/gal (Push) · 1ml/gal (Base Water)',
+    body: 'Calcium nitrate and magnesium chelate. Calcium is critical for cell wall integrity and tip growth; Mg is the central atom in every chlorophyll molecule.',
+    rules: [
+      { text: 'Not needed with 13-3-15 — adding more risks lockout.', warn: false },
+      { text: 'Base Water week: 1ml/gal to maintain baseline Ca during flush — not a feeding dose.', warn: false }
+    ]
+  },
+  'kelp': {
+    color: '#7a9e7e',
+    type: 'Bio-stimulant',
+    name: 'Bloom City Kelp',
+    dose: '2ml/gal (Base/Push) · 5ml/gal (Treat/Build)',
+    body: 'Cold-processed kelp extract rich in cytokinins — plant hormones that promote cell division and delay senescence. Also provides 60+ trace minerals and alginic acid, which feeds beneficial microbes.',
+    rules: [{ text: 'Higher dose on organic weeks — no competing EC, so microbes process the full kelp carbon.', warn: false }]
+  },
+  'rapidstart': {
+    color: '#7a9e7e',
+    type: 'Root Stimulant',
+    name: 'GH Rapidstart',
+    dose: '1ml/gal · Most weeks',
+    body: 'Hormone and amino acid blend promoting lateral root branching and root hair density. More root surface area means greater nutrient and water uptake efficiency — especially valuable in chunky inorganic media where roots need to explore large pore spaces.',
+    rules: []
+  },
+  'recharge': {
+    color: '#a064dc',
+    type: 'Organic Amendment',
+    name: 'Real Growers Recharge',
+    dose: '½ tsp/gal · Weeks 4 & 5',
+    body: 'Blended mycorrhizae, Trichoderma, beneficial bacteria, humic acid, fulvic acid, and kelp. Humic/fulvic acids chelate bound minerals and feed soil biology. Cycling organics monthly keeps the microbiome diverse.',
+    rules: [{ text: '⚠ Never mix with synthetic fertilizers — high EC kills the biology.', warn: true }]
+  },
+  'hygrozyme': {
+    color: '#50a0e6',
+    type: 'Enzyme · Stable in solution',
+    name: 'Hygrozyme',
+    dose: '2ml/gal · Weeks 4 & 6',
+    body: 'Concentrated cellulase enzyme formula. Cellulase digests dead root cellulose — preventing spent root tissue from becoming an anaerobic habitat for Pythium and Fusarium. Enzymatic (not live), stable in solution.',
+    rules: [
+      { text: 'Enzyme-stable — not a live organism. Can be pre-mixed, stands in can safely.', warn: false },
+      { text: 'TREAT week: cleans root zone during organic cycling. BASE WATER week: breaks down debris during flush.', warn: false }
+    ]
+  },
+  'sns209': {
+    color: '#7a9e7e',
+    type: 'IPM · Preventive Drench',
+    name: 'SNS 209',
+    dose: '8ml/gal · Weeks 1-2, 4',
+    body: 'Rosemary and clove oil extract used as a systemic preventive drench. Creates a terpene environment in the root zone inhospitable to fungus gnats, shore flies, and root aphids. Applied preventively — not as an emergency response.',
+    rules: []
+  },
+  'hydroguard': {
+    color: '#48c774',
+    type: 'Beneficial Bacteria · AT POUR',
+    name: 'Hydroguard',
+    dose: '2ml/gal · AT POUR — never pre-mix',
+    body: 'Bacillus amyloliquefaciens — colonizes root surfaces, outcompetes root pathogens through resource competition and direct antifungal compound production. Consumes dissolved oxygen in standing water and dies within 24-48hr.',
+    rules: [{ text: '⚠ Fresh at pour only — live organism, dies in solution within 24-48hr. Add to can and water within 1 hour.', warn: true }]
+  },
+  'fgx': {
+    color: '#48c774',
+    type: 'Beneficial Microbes · AT POUR',
+    name: 'Microbe Life FGX',
+    dose: '1.5ml/gal · AT POUR — never pre-mix',
+    body: 'Diverse consortium of beneficial bacteria and fungi including phosphate-solubilizing strains that convert bound phosphate into plant-available orthophosphate — increasing effective P availability without raising applied doses.',
+    rules: [{ text: '⚠ Fresh at pour only — live microbes, same stability window as Hydroguard.', warn: true }]
+  },
+  'orca': {
+    color: '#48c774',
+    type: 'Mycorrhizae · AT POUR',
+    name: 'Orca',
+    dose: '2ml/gal standard · 5ml/gal BUILD week · AT POUR',
+    body: 'Liquid mycorrhizal inoculant. Mycorrhizae form symbiotic networks with root cells, extending effective root reach by 100-1000× and exchanging phosphorus and water for plant sugars. The 5ml heavy dose on BUILD week saturates the root zone for maximum colonization.',
+    rules: [
+      { text: '⚠ Fresh at pour only — spores degrade with EC drift and pH shift in solution.', warn: true },
+      { text: 'At repot: 5ml direct on exposed roots. Skip on PUSH week — high EC suppresses colonization.', warn: false }
+    ]
+  }
+};
+
+function scienceCard(key) {
+  const d = SCIENCE[key];
+  if (!d) return null;
+  const rules = d.rules.map(r =>
+    `<div class="sc-rule${r.warn ? ' warn' : ''}">${r.text}</div>`
+  ).join('');
+  return `<div class="science-card">
+    <div class="sc-header" style="--science-color: ${d.color}">
+      <span class="sc-type">${d.type}</span>
+      <div class="sc-name">${d.name}</div>
+      <div class="sc-dose">${d.dose}</div>
+    </div>
+    <div class="sc-body">
+      <p>${d.body}</p>
+      ${rules}
+    </div>
+  </div>`;
+}
+
+// Tab switching
+document.querySelectorAll('.week-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    const week = tab.dataset.week;
+    document.querySelectorAll('.week-tab').forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+    document.querySelectorAll('.mix-panel').forEach(p => p.classList.remove('active'));
+    tab.classList.add('active');
+    tab.setAttribute('aria-selected', 'true');
+    document.getElementById('panel-' + week).classList.add('active');
+  });
+});
+
+// Science popups
+document.querySelectorAll('.why-btn').forEach(btn => {
+  btn.addEventListener('click', e => {
+    e.stopPropagation();
+    const row = btn.closest('.ingredient-row');
+    const key = row.dataset.ing;
+    const panel = row.closest('.mix-panel');
+    const panelId = panel.id.replace('panel-', '');
+    const col = panel.querySelector('.science-col');
+
+    // Toggle active state
+    const wasActive = row.classList.contains('active-ing');
+    panel.querySelectorAll('.ingredient-row').forEach(r => r.classList.remove('active-ing'));
+    if (wasActive) {
+      col.innerHTML = '<div class="science-placeholder"><p>Tap any <strong>?</strong> to see the science behind that ingredient.</p></div>';
+      return;
+    }
+    row.classList.add('active-ing');
+    const card = scienceCard(key);
+    col.innerHTML = card || '<div class="science-placeholder"><p>No science data for this ingredient yet.</p></div>';
+  });
+});
+</script>

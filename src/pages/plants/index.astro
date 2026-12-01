@@ -1,0 +1,30 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="Plants" description="Growing guides, care protocols, and science-backed systems for aroids, carnivorous plants, greenhouse growing, and more.">
+  <div class="container" style="padding-top: 3rem; padding-bottom: 6rem;">
+    <p class="eyebrow">Refinery Roots</p>
+    <h1>Plants</h1>
+    <p>Everything in the ground, in a pot, or under glass. Protocol-driven growing built on botany research and what actually works.</p>
+    <hr />
+    <div class="section-grid">
+      <a href="/plants/plant-care" class="section-card">
+        <div class="sc-icon">🌿</div>
+        <h2>Plant Care</h2>
+        <p>Nutrient protocols, biological systems, and watering science for tropical aroids and collector plants.</p>
+        <span class="sc-link">View protocols →</span>
+      </a>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .eyebrow { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--sage); margin-bottom: 1rem; }
+  .section-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+  .section-card { display: block; background: var(--charcoal-mid); border: 1px solid var(--border); border-radius: 8px; padding: 1.75rem; text-decoration: none; transition: border-color 0.2s; }
+  .section-card:hover { border-color: var(--sage); }
+  .sc-icon { font-size: 2rem; margin-bottom: 1rem; }
+  .section-card h2 { font-size: 1.3rem; margin-bottom: 0.5rem; color: var(--cream); }
+  .section-card p { font-size: 0.88rem; color: var(--cream-dim); max-width: none; margin-bottom: 1rem; }
+  .sc-link { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--sage-light); }
+</style>
